@@ -42,6 +42,8 @@
   Stop
 # Program:
 # Output:
+<img width="1407" height="797" alt="Screenshot 2026-12-12 211014" src="https://github.com/user-attachments/assets/9b698c4d-8dd9-4614-b9ab-f1fc7bd88c15" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -90,6 +92,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1296" height="826" alt="Screenshot 2026-12-12 211115" src="https://github.com/user-attachments/assets/7f54ec28-01d8-421c-bff1-f8a6921a3ae8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -138,6 +142,8 @@ Thus, the program was implemented and executed successfully, and the required ou
  Stop
 # Program:
 # Output:
+<img width="1418" height="716" alt="Screenshot 2026-12-12 211234" src="https://github.com/user-attachments/assets/c5a0f5a2-fc78-4f56-a1e6-8b85f7ba2f97" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -186,6 +192,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1117" height="660" alt="Screenshot 2026-12-12 211400" src="https://github.com/user-attachments/assets/8dcbf781-df1b-46b7-b654-ec03b60e7bc0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -221,6 +229,8 @@ To build a C program to convert a string as described above, using a user-define
  Stop
 # Program:
 # Output:
+<img width="1182" height="700" alt="Screenshot 2026-12-12 211535" src="https://github.com/user-attachments/assets/dc6a7a10-8560-409a-a30e-1ba8f0af512d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
